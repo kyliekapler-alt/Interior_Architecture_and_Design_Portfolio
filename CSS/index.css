@@ -1,0 +1,568 @@
+
+/* ==========================================
+   KYLIE KAPLER PORTFOLIO
+   INDEX / HOME PAGE STYLES
+   Original pink, lavender, cream and plum theme
+========================================== */
+
+/* COLOR PALETTE */
+
+:root {
+    --plum: #650052;
+    --deep-plum: #4b003f;
+    --pink: #f6e5e9;
+    --blush: #faeef0;
+    --lavender: #eee5f1;
+    --cream: #fffbee;
+    --white: #ffffff;
+    --text: #493849;
+    --muted: #887988;
+    --border: #e8d3df;
+}
+
+/* PAGE RESET */
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--text);
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.65;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: var(--plum);
+}
+
+/* SIDEBAR NAVIGATION */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 220px;
+    height: 100vh;
+    padding: 35px 25px;
+    background: var(--pink);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    overflow-y: auto;
+}
+
+.brand {
+    display: block;
+    color: var(--plum);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.1;
+    text-decoration: none;
+    margin-bottom: 35px;
+}
+
+.brand-flourish {
+    color: #cba8d7;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-label {
+    color: var(--plum);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+}
+
+.sidebar nav a {
+    color: var(--text);
+    font-size: 1.3rem;
+    text-decoration: none;
+    padding: 4px 0;
+    transition: 0.2s ease;
+}
+
+.sidebar nav a:hover {
+    color: var(--plum);
+    font-weight: 700;
+}
+
+.sidebar-note {
+    margin-top: auto;
+    color: var(--muted);
+    font-size: 1.2rem;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: calc(100% - 220px);
+    margin-right: 220px;
+    min-width: 0;
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3 {
+    color: var(--plum);
+    font-family: "Playfair Display", Georgia, serif;
+    line-height: 1.2;
+}
+
+.eyebrow {
+    color: var(--plum);
+    font-size: 1.30rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+h1 span,
+h2 span {
+    color: #9b6b9c;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background: var(--plum);
+    color: var(--white);
+    padding: 12px 25px;
+    border: 2px solid var(--plum);
+    border-radius: 4px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.button:hover {
+    background: var(--deep-plum);
+    border-color: var(--deep-plum);
+    transform: translateY(-2px);
+}
+
+/* INTRO / HERO */
+
+.intro {
+    min-height: 420px;
+    padding: 55px 6%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 35px;
+    background: var(--pink);
+}
+
+.intro-copy {
+    max-width: 600px;
+}
+
+.intro-copy h1 {
+    font-size: clamp(2.3rem, 4vw, 3.6rem);
+    margin: 12px 0;
+}
+
+.intro-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+.intro .portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    box-sizing: border-box;
+    border: 3px solid #d9b8d9;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 42px 6%;
+    background: var(--lavender);
+}
+
+.about-heading {
+    margin-bottom: 20px;
+}
+
+.about-heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin: 8px 0;
+}
+
+.about-copy {
+    max-width: 900px;
+    line-height: 1.8;
+}
+
+.about-copy p {
+    margin-bottom: 15px;
+    font-size: x-large
+}
+
+.focus-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.focus-tags span {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--plum);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 9px 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* PROJECT SECTION */
+
+.projects {
+    padding: 48px 6%;
+    background: var(--cream);
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    margin: 8px 0 0;
+}
+
+.section-note {
+    color: var(--muted);
+    font-size: 1.25rem;
+    text-align: right;
+}
+
+/* PROJECT CARDS */
+
+.project-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: stretch;
+    background: var(--blush);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(70, 25, 65, 0.06);
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 275px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 27px 30px;
+    align-self: center;
+}
+
+.project-type {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--plum);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.project-info h3 {
+    font-size: 1.45rem;
+    margin: 12px 0;
+}
+
+.project-info p {
+    font-size: 0.92rem;
+}
+
+.image-note {
+    color: var(--muted);
+    font-size: 1.0rem !important;
+    font-style: italic;
+}
+
+/* ALTERNATING PROJECT CARD */
+
+.project-reverse {
+    background: var(--lavender);
+}
+
+.project-reverse img {
+    order: 2;
+}
+
+.project-third {
+    background: var(--pink);
+}
+
+/* PICU PLACEHOLDER */
+
+.project-placeholder {
+    min-height: 275px;
+    background: #e6d8e9;
+    color: var(--plum);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.5rem;
+}
+
+.placeholder-mark {
+    font-size: 3.5rem;
+    color: #a77eaf;
+}
+
+.project-placeholder small {
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 0.8rem;
+}
+
+/* MORE WORK */
+
+.more-work {
+    margin: 28px 0 0;
+    padding: 20px;
+    background: var(--lavender);
+    border-left: 5px solid var(--plum);
+    font-size: 0.9rem;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 48px 6%;
+    text-align: center;
+    background: var(--pink);
+}
+
+.contact h2 {
+    font-size: clamp(2rem, 3vw, 2.7rem);
+    margin: 10px 0;
+}
+
+.contact > p:not(.eyebrow):not(.email-note) {
+    max-width: 650px;
+    margin: 15px auto 25px;
+    font-size: larger
+}
+
+.button-dark {
+    background: var(--plum);
+    color: white;
+}
+
+.email-note {
+    color: var(--muted);
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 22px 6%;
+    background: var(--lavender);
+    color: var(--muted);
+    font-size: 1.5rem;
+}
+
+.footer a {
+    color: var(--plum);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* SKIP LINK */
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    z-index: 1000;
+    background: var(--plum);
+    color: white;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 20px 5%;
+    }
+
+    .brand {
+        margin-bottom: 15px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .intro {
+        min-height: 350px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .intro {
+        grid-template-columns: 1fr;
+        padding: 38px 5%;
+        gap: 22px;
+    }
+
+    .intro-copy h1 {
+        font-size: 2.3rem;
+    }
+
+    .intro .portrait {
+        height: 300px;
+    }
+
+    .about,
+    .projects,
+    .contact {
+        padding: 35px 5%;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-note {
+        text-align: left;
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img,
+    .project-placeholder {
+        height: 240px;
+        min-height: 240px;
+    }
+
+    .project-reverse img {
+        order: 0;
+    }
+
+    .project-info {
+        padding: 22px;
+    }
+
+    .focus-tags {
+        gap: 8px;
+    }
+
+    .focus-tags span {
+        font-size: 0.8rem;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #b98bc9;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
